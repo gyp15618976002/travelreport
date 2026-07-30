@@ -24,13 +24,13 @@ document.addEventListener('DOMContentLoaded', () => {
   buildItinerary();
 });
 
-// ===== Homepage: scroll hint click =====
-document.querySelector('.scroll-hint')?.addEventListener('click', () => {
+// ===== Homepage: go button click =====
+document.querySelector('.hero-go')?.addEventListener('click', () => {
   showPage('directory');
 });
 
 // ===== Directory Back =====
-document.getElementById('dirBack')?.addEventListener('click', () => {
+document.querySelector('.dir-back')?.addEventListener('click', () => {
   showPage('home');
 });
 
